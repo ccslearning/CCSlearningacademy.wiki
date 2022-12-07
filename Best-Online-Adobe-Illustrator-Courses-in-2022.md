@@ -25,7 +25,7 @@ By completing this course, you can boost your CV as the demand for professionals
 
 After you have completed the essentials course, you would need to transit to the advanced program.
 
-In this , you will advance your knowledge of basic Illustrator skills by mastering lines and strokes. Additionally, you will learn to create beautiful charts and graphs.
+In this adobe illustrator CC advanced certification course, you will advance your knowledge of basic Illustrator skills by mastering lines and strokes. Additionally, you will learn to create beautiful charts and graphs.
 
 Improved productivity and workflow are some of the pretty advantages you gain from learning this upgraded version of Adobe Illustrator.
 Indeed, this is one of the best online adobe illustrator courses for those who seek to advance their primary knowledge of Adobe.
@@ -48,3 +48,42 @@ Adobe Illustrator is widely renowned for its sophisticated design, usability, an
 
 To acquire mastery over Adobe Illustrator, commitment and dedication are necessary. With regular upgrades issued throughout the years, mastering this program may take some effort but can be learned through enrolling in an effective online tutorial and maintaining an eagerness to learn.
 
+<html>
+<body>
+<!--StartFragment--><div ccp_infra_version='3' ccp_infra_timestamp='1670426887783' ccp_infra_user_hash='1470499362' ccp_infra_copy_id='' data-ccp-timestamp='1670426887783'><html><head><meta name=ProgId content=Excel.Sheet><meta name=Generator content="Microsoft Excel 15"><style>table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl64
+	{color:#0563C1;
+	text-decoration:underline;
+	text-underline-style:single;}
+</style></head><body link="#0563C1" vlink="#954F72">
+
+https://www.ccslearningacademy.com/product/adobe-illustrator-cc-advanced/
+--
+
+
+</body></html></div><!--EndFragment-->
+</body>
+</html>
