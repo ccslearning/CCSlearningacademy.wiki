@@ -48,6 +48,7 @@ Adobe Illustrator is widely renowned for its sophisticated design, usability, an
 
 To acquire mastery over Adobe Illustrator, commitment and dedication are necessary. With regular upgrades issued throughout the years, mastering this program may take some effort but can be learned through enrolling in an effective online tutorial and maintaining an eagerness to learn.
 
+## Course:
 <html>
 <body>
 <!--StartFragment--><div ccp_infra_version='3' ccp_infra_timestamp='1670426887783' ccp_infra_user_hash='1470499362' ccp_infra_copy_id='' data-ccp-timestamp='1670426887783'><html><head><meta name=ProgId content=Excel.Sheet><meta name=Generator content="Microsoft Excel 15"><style>table
